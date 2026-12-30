@@ -60,7 +60,6 @@
     "eslint": "^8.51.0",
     "eslint-config-prettier": "^10.1.2",
     "eslint-plugin-prettier": "^5.2.6",
-    "expo-shared-preferences": "0.4.0",
     "jest": "^29.7.0",
     "prettier": "^3.5.3",
     "react": "19.1.4",
@@ -85,9 +84,7 @@
   },
   "resolutions": {
     "@types/react": "^18.2.44",
-    "tmp": "^0.2.6",
-    "postcss": "^8.5.10",
-    "uuid": "^11.1.1"
+    "tmp": "^0.2.6"
   },
   "packageManager": "yarn@4.1.1",
   "jest": {
@@ -172,18 +169,12 @@
   },
   "overrides": {
     "tmp": "^0.2.6",
-    "uuid": "^11.1.1",
     "release-it": {
       "lodash": "^4.18.0"
     },
-    "@expo/metro-config": {
-      "postcss": "^8.5.10"
-    },
     "basic-ftp": "^6.2.4",
     "@octokit/plugin-paginate-rest": "9.2.2",
-    "glob@^10": "14.0.6",
     "minimatch@^9": "11.0.8",
-    "tar": "8.0.2",
     "semver@^5": "5.7.3",
     "semver@^7": "7.8.6"
   }
