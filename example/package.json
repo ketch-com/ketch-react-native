@@ -46,6 +46,7 @@
   },
   "packageManager": "yarn@4.2.2",
   "resolutions": {
+    "glob": "15.0.5",
     "minimatch@npm:^9.0.4": "11.0.25",
     "fast-xml-parser": "^5.12.0"
   }
